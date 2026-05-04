@@ -34,7 +34,7 @@ and Agentic workflows.
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 
 ## 📌 Featured Projects
-- 🎬 [Azure Video Compliance QA Pipeline](https://github.com/shwetagupta042/azure-video-compliance)
+- 🎬 [Multimodal Compliance Auditor with LangGraph in Azure Cloud](github.com/shwetagupta042/multimodal-compliance-auditor-langgraph)
 <!--
 - 🔭 [BLIP + YOLO on Triton](https://github.com/shwetagupta042/blip-yolo-triton)
 - ⚙️ [Predictive Maintenance](https://github.com/shwetagupta042/predictive-maintenance)
